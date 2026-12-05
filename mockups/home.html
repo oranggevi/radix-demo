@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Макет главной — стоматология «Радикс», Южно-Сахалинск (прототип)</title>
+<link rel="icon" type="image/svg+xml" href="../assets/logo/favicon.svg">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+
+<a class="visually-hidden" href="#main">Перейти к содержанию</a>
+
+<header class="header">
+  <div class="wrap header__row">
+    <a class="logo" href="#" aria-label="RADIX, стоматология Радикс, на главную">
+      <img class="logo__mark" src="../assets/logo/radix-mark-small.svg" width="120" height="109" alt="">
+      <span class="logo__text">
+        <img class="logo__word" src="../assets/logo/radix-wordmark.svg" width="170" height="28" alt="RADIX">
+        <small>стоматология в&nbsp;Южно-Сахалинске</small>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#uslugi">Услуги и&nbsp;цены</a>
+      <a href="#tehnologii">Оборудование</a>
+      <a href="#vrachi">Врачи</a>
+      <a href="#vizit">Первый визит</a>
+      <a href="#kontakty">Контакты</a>
+    </nav>
+    <div class="header__right">
+      <a class="header__phone" href="tel:+74242500050">+7&nbsp;(4242)&nbsp;50-00-50</a>
+      <a class="btn btn--quiet header__cta" href="#zapis">Записаться</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 1. Первый экран: кто, где, как записаться + фото-коллаж -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero__grid">
+        <div class="hero__text">
+          <h1 class="h1" id="hero-title">Стоматология на&nbsp;проспекте Победы,&nbsp;65А</h1>
+          <p class="lead">Лечим зубы и&nbsp;каналы под микроскопом, ставим имплантаты Nobel Biocare, делаем коронки по&nbsp;технологии CEREC, исправляем прикус.</p>
+          <div class="hero__call">
+            <p class="hero__call-label">Запись по&nbsp;телефону, ежедневно с&nbsp;9:00 до&nbsp;19:00</p>
+            <a class="phone-big" href="tel:+74242500050">+7&nbsp;(4242) 50-00-50</a>
+            <div class="hero__actions">
+              <a class="btn btn--primary hero__btn" href="tel:+74242500050">
+                <span class="icon icon--phone" aria-hidden="true"></span>
+                Позвонить
+              </a>
+              <a href="#zapis">Оставить заявку на&nbsp;сайте</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="collage">
+          <figure class="pic collage__main">
+            <img src="../assets/demo-photos/hero-consult.jpg" width="1600" height="1200" fetchpriority="high"
+                 alt="Врач беседует с&nbsp;пациенткой, она сидит в&nbsp;стоматологическом кресле" style="object-position: 45% 50%;">
+            <span class="demo-tag">демо-фото</span>
+            <figcaption class="pic__chip">Осмотр и&nbsp;консультация&nbsp;— в&nbsp;день обращения</figcaption>
+          </figure>
+          <figure class="pic collage__small">
+            <img src="../assets/demo-photos/microscope.jpg" width="1600" height="1053"
+                 alt="Врач лечит зуб, глядя в&nbsp;стоматологический микроскоп" style="object-position: 30% 50%;">
+            <span class="demo-tag">демо-фото</span>
+            <figcaption class="pic__chip">Каналы&nbsp;— под микроскопом</figcaption>
+          </figure>
+          <figure class="pic collage__small">
+            <img src="../assets/demo-photos/cabinet.jpg" width="1600" height="1070"
+                 alt="Светлый стоматологический кабинет с&nbsp;креслом и&nbsp;монитором" style="object-position: 55% 50%;">
+            <span class="demo-tag">демо-фото</span>
+            <figcaption class="pic__chip">Без выходных, 9:00–19:00</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <ul class="hero__facts">
+        <li><b>Южно-Сахалинск,</b> пр.&nbsp;Победы,&nbsp;65А</li>
+        <li><b>Без выходных,</b> 9:00–19:00</li>
+        <li><b>Осмотр</b> в&nbsp;день обращения</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Бегущая строка: технологии клиники (только факты из CLAUDE.md).
+       Декор — полный список есть в блоке «На чём мы работаем». -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker__track">
+      <span>Nobel Biocare</span><span>All-on-4</span><span>CEREC</span><span>КТ 2D/3D</span><span>Эндодонтический микроскоп</span><span>SAF</span><span>Procera</span><span>Invisalign</span><span>Виниры IPS E-max</span><span>ZOOM-4</span><span>Лечение ВНЧС</span>
+      <span>Nobel Biocare</span><span>All-on-4</span><span>CEREC</span><span>КТ 2D/3D</span><span>Эндодонтический микроскоп</span><span>SAF</span><span>Procera</span><span>Invisalign</span><span>Виниры IPS E-max</span><span>ZOOM-4</span><span>Лечение ВНЧС</span>
+    </div>
+  </div>
+
+  <!-- 2. Услуги: четыре главных направления с фото, остальное строками -->
+  <section class="section" id="uslugi" aria-labelledby="uslugi-title">
+    <div class="wrap">
+      <div class="section__head section__head--split">
+        <h2 class="h2" id="uslugi-title">Что лечим и&nbsp;сколько это стоит</h2>
+        <p class="muted">Здесь минимальные цены по&nbsp;прайсу клиники. Точную стоимость врач называет после осмотра, когда видно, что именно нужно сделать.</p>
+      </div>
+
+      <ul class="svc-grid">
+        <li class="svc">
+          <figure class="pic">
+            <img src="../assets/demo-photos/procedure.jpg" width="1600" height="2400" loading="lazy"
+                 alt="Два врача лечат пациента в&nbsp;кресле, у&nbsp;врача на&nbsp;голове лампа-налобник" style="object-position: 50% 30%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="svc__body">
+            <h3 class="svc__name">Лечение зубов и&nbsp;каналов</h3>
+            <p class="svc__what">Кариес, пульпит, повторное лечение каналов. Каналы лечим под&nbsp;микроскопом, с&nbsp;системой SAF.</p>
+            <p class="svc__price">от&nbsp;<span class="stub">[цена]</span>&nbsp;₽</p>
+            <a class="svc__link" href="#">Подробнее о&nbsp;лечении</a>
+          </div>
+        </li>
+        <li class="svc">
+          <figure class="pic">
+            <img src="../assets/demo-photos/implant-model.jpg" width="1600" height="1067" loading="lazy"
+                 alt="Учебная модель челюсти: имплантат с&nbsp;коронкой между двумя зубами" style="object-position: 45% 50%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="svc__body">
+            <h3 class="svc__name">Имплантация</h3>
+            <p class="svc__what">Имплантаты Nobel Biocare с&nbsp;поверхностью TiUnite. Протокол <span class="nw">All-on-4</span>, когда зубов на&nbsp;челюсти не&nbsp;осталось.</p>
+            <p class="svc__price">от&nbsp;<span class="stub">[цена]</span>&nbsp;₽ <small>за&nbsp;имплантат</small></p>
+            <a class="svc__link" href="#">Подробнее об&nbsp;имплантации</a>
+          </div>
+        </li>
+        <li class="svc">
+          <figure class="pic">
+            <img src="../assets/demo-photos/dentist-work.jpg" width="1600" height="1067" loading="lazy"
+                 alt="Врач в&nbsp;маске настраивает лампу над пациенткой в&nbsp;кресле" style="object-position: 70% 40%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="svc__body">
+            <h3 class="svc__name">Коронки и&nbsp;виниры</h3>
+            <p class="svc__what">Коронки CEREC из&nbsp;диоксида циркония и&nbsp;<span class="nw">E-max</span>, конструкции Procera, виниры <span class="nw">IPS E-max</span>, нейлоновые протезы.</p>
+            <p class="svc__price">от&nbsp;<span class="stub">[цена]</span>&nbsp;₽</p>
+            <a class="svc__link" href="#">Подробнее о&nbsp;протезировании</a>
+          </div>
+        </li>
+        <li class="svc">
+          <figure class="pic">
+            <img src="../assets/demo-photos/aligners.jpg" width="1600" height="1143" loading="lazy"
+                 alt="Руки держат прозрачные элайнеры и&nbsp;футляр для них" style="object-position: 50% 40%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="svc__body">
+            <h3 class="svc__name">Исправление прикуса</h3>
+            <p class="svc__what">Сапфировые и&nbsp;металлические брекеты, элайнеры Invisalign.</p>
+            <p class="svc__price">от&nbsp;<span class="stub">[цена]</span>&nbsp;₽</p>
+            <a class="svc__link" href="#">Подробнее об&nbsp;ортодонтии</a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="more">
+        <h3 class="more__title">Ещё лечим</h3>
+        <div>
+          <ul class="price-list">
+            <li class="price-row">
+              <p class="price-row__name">Боль в&nbsp;челюсти, щелчки, ВНЧС</p>
+              <p class="price-row__what">Диагностика и&nbsp;лечение височно-нижнечелюстного сустава, нейромышечная стоматология.</p>
+              <p class="price-row__price">от&nbsp;<span class="stub">[цена]</span>&nbsp;₽</p>
+              <a class="price-row__link" href="#">Подробнее о&nbsp;лечении ВНЧС</a>
+            </li>
+            <li class="price-row">
+              <p class="price-row__name">Костная и&nbsp;десневая пластика</p>
+              <p class="price-row__what">Наращивание кости, синус-лифтинг, пластика десны. Обычно это подготовка к&nbsp;имплантации.</p>
+              <p class="price-row__price">от&nbsp;<span class="stub">[цена]</span>&nbsp;₽</p>
+              <a class="price-row__link" href="#">Подробнее о&nbsp;пластике</a>
+            </li>
+            <li class="price-row">
+              <p class="price-row__name">Отбеливание</p>
+              <p class="price-row__what">Кабинетное отбеливание системой <span class="nw">ZOOM-4</span>.</p>
+              <p class="price-row__price">от&nbsp;<span class="stub">[цена]</span>&nbsp;₽</p>
+              <a class="price-row__link" href="#">Подробнее об&nbsp;отбеливании</a>
+            </li>
+          </ul>
+          <div class="services__foot">
+            <a href="#">Полный прайс-лист</a>
+            <p class="note">Имеются противопоказания. Необходима консультация специалиста.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Технологии как доказательство -->
+  <section class="section deep" id="tehnologii" aria-labelledby="tech-title">
+    <div class="wrap">
+      <div class="section__head section__head--split">
+        <h2 class="h2" id="tech-title">На&nbsp;чём мы&nbsp;работаем</h2>
+        <p class="lead">Называем оборудование, системы и&nbsp;материалы&nbsp;— по&nbsp;этим названиям их&nbsp;можно найти и&nbsp;проверить.</p>
+      </div>
+
+      <div class="tech-lead">
+        <figure class="pic">
+          <img src="../assets/demo-photos/xray.jpg" width="1600" height="1067" loading="lazy"
+               alt="Врач рассматривает снимки зубов на&nbsp;световом экране" style="object-position: 40% 40%;">
+          <span class="demo-tag">демо-фото</span>
+          <figcaption class="pic__chip">Компьютерный томограф 2D/3D</figcaption>
+        </figure>
+        <div class="tech-lead__text">
+          <p class="tech-lead__kicker">Диагностика</p>
+          <h3 class="h3">Сначала снимок, потом план лечения</h3>
+          <p class="muted">Объёмный снимок на&nbsp;КТ показывает кость и&nbsp;корни до&nbsp;начала лечения. По&nbsp;нему врач планирует имплантацию. При болях в&nbsp;челюсти, щелчках и&nbsp;стёртых зубах дополнительно оценивают работу мышц и&nbsp;сустава&nbsp;— это нейромышечная диагностика.</p>
+        </div>
+      </div>
+
+      <div class="spec">
+        <div class="spec__group">
+          <h3 class="spec__group-title">Лечение каналов</h3>
+          <dl class="spec__items">
+            <div class="spec__item">
+              <dt>Эндодонтический микроскоп</dt>
+              <dd>Увеличение, при котором видны устья каналов и&nbsp;трещины, незаметные глазу.</dd>
+            </div>
+            <div class="spec__item">
+              <dt>Система SAF</dt>
+              <dd>Самоадаптирующийся файл: подстраивается под форму канала и&nbsp;очищает его с&nbsp;постоянной промывкой.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="spec__group">
+          <h3 class="spec__group-title">Имплантация</h3>
+          <dl class="spec__items">
+            <div class="spec__item">
+              <dt>Nobel Biocare</dt>
+              <dd>Имплантаты этого производителя с&nbsp;поверхностью TiUnite.</dd>
+            </div>
+            <div class="spec__item">
+              <dt><span class="nw">All-on-4</span></dt>
+              <dd>Несъёмный протез на&nbsp;всю челюсть с&nbsp;опорой на&nbsp;четыре имплантата.</dd>
+            </div>
+            <div class="spec__item">
+              <dt>Procera</dt>
+              <dd>Индивидуальные коронки и&nbsp;абатменты Nobel Biocare, изготовленные по&nbsp;цифровой модели.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="spec__group">
+          <h3 class="spec__group-title">Коронки, виниры, прикус</h3>
+          <dl class="spec__items">
+            <div class="spec__item">
+              <dt>CEREC</dt>
+              <dd>Цифровой оттиск вместо слепочной массы, коронки из&nbsp;диоксида циркония и&nbsp;<span class="nw">E-max</span>. <span class="stub">[уточнить: делаете&nbsp;ли коронку за&nbsp;один визит]</span></dd>
+            </div>
+            <div class="spec__item">
+              <dt>Виниры <span class="nw">IPS E-max</span></dt>
+              <dd>Тонкие керамические накладки на&nbsp;переднюю поверхность зуба.</dd>
+            </div>
+            <div class="spec__item">
+              <dt>Invisalign и&nbsp;брекеты</dt>
+              <dd>Прозрачные элайнеры, сапфировые и&nbsp;металлические брекеты.</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="study">
+        <div class="study__text">
+          <h3 class="h3">Наши учёбы</h3>
+          <p class="muted">Клиника проводит научно-практические конференции для стоматологов. <span class="stub">[темы, даты, кто выступал]</span></p>
+        </div>
+        <div class="photo" role="img" aria-label="Место для фотографии с&nbsp;конференции клиники">
+          <span>Фото: конференция в&nbsp;клинике&nbsp;— зал, докладчик, слайд. Снимет фотограф команды или возьмём из&nbsp;архива клиники.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3а. Видео из клиники. На старом сайте 5 роликов на YouTube (All-on-4, микроскоп,
+       пародонтология, 5-я конференция, новости). Новые снимет видеограф команды.
+       В демо — обложка + play, без встраивания плеера. -->
+  <section class="section section--tight" id="video" aria-labelledby="video-title">
+    <div class="wrap">
+      <div class="section__head section__head--split">
+        <h2 class="h2" id="video-title">Видео из&nbsp;клиники</h2>
+        <p class="muted">Показываем, как проходит лечение и&nbsp;на&nbsp;каком оборудовании, — чтобы вы&nbsp;знали, чего ждать, ещё до&nbsp;визита.</p>
+      </div>
+
+      <div class="videos">
+        <a class="video video--main" href="#" aria-label="Смотреть видео: All-on-4 — зубы на&nbsp;четырёх имплантатах">
+          <figure class="pic">
+            <img src="../assets/demo-photos/cabinet-chair.jpg" width="1600" height="1067" loading="lazy"
+                 alt="" style="object-position: 50% 55%;">
+            <span class="video__play" aria-hidden="true"></span>
+            <span class="demo-tag">демо-обложка</span>
+          </figure>
+          <span class="video__title"><span class="nw">All-on-4</span>: зубы на&nbsp;четырёх имплантатах</span>
+          <span class="video__meta">Как проходит протокол и&nbsp;что чувствует пациент <span class="stub">[длительность]</span></span>
+        </a>
+
+        <div class="videos__side">
+          <a class="video" href="#" aria-label="Смотреть видео: лечение каналов под микроскопом">
+            <figure class="pic">
+              <img src="../assets/demo-photos/doctor-1.jpg" width="1600" height="2400" loading="lazy" alt="" style="object-position: 50% 30%;">
+              <span class="video__play" aria-hidden="true"></span>
+            </figure>
+            <span>
+              <span class="video__title">Лечение каналов под&nbsp;микроскопом</span><br>
+              <span class="video__meta">Эндодонтия <span class="stub">[мин]</span></span>
+            </span>
+          </a>
+          <a class="video" href="#" aria-label="Смотреть видео: пародонтология — лечение дёсен">
+            <figure class="pic">
+              <img src="../assets/demo-photos/tools.jpg" width="1600" height="1200" loading="lazy" alt="" style="object-position: 50% 45%;">
+              <span class="video__play" aria-hidden="true"></span>
+            </figure>
+            <span>
+              <span class="video__title">Пародонтология: лечение дёсен</span><br>
+              <span class="video__meta">Пародонтология <span class="stub">[мин]</span></span>
+            </span>
+          </a>
+          <a class="video" href="#" aria-label="Смотреть видео: научно-практическая конференция в клинике">
+            <figure class="pic">
+              <img src="../assets/demo-photos/doctor-5.jpg" width="1600" height="1200" loading="lazy" alt="" style="object-position: 60% 40%;">
+              <span class="video__play" aria-hidden="true"></span>
+            </figure>
+            <span>
+              <span class="video__title">Конференция для стоматологов в&nbsp;«Радиксе»</span><br>
+              <span class="video__meta">Наши учёбы <span class="stub">[мин]</span></span>
+            </span>
+          </a>
+        </div>
+      </div>
+      <p class="note videos__note">Обложки и&nbsp;ролики в&nbsp;макете&nbsp;— демо. Видео для сайта снимет видеограф команды.</p>
+    </div>
+  </section>
+
+  <!-- 4. Врачи — насыщенный индиго-блок -->
+  <section class="section indigo" id="vrachi" aria-labelledby="vrachi-title">
+    <div class="wrap">
+      <div class="section__head section__head--split">
+        <h2 class="h2" id="vrachi-title">Кто будет вас лечить</h2>
+        <div class="section__aside">
+          <p class="muted">У&nbsp;каждого врача указываем специальность, стаж, образование и&nbsp;сертификаты, чтобы до&nbsp;визита было понятно, к&nbsp;кому вы&nbsp;идёте.</p>
+          <p class="demo-note">Фото в&nbsp;этом блоке&nbsp;— демо из&nbsp;фотобанка, это не&nbsp;врачи клиники. Портреты врачей «Радикса» снимет фотограф команды.</p>
+        </div>
+      </div>
+      <div class="carousel" aria-roledescription="карусель" aria-label="Врачи клиники">
+        <ul class="doctors" tabindex="0" aria-label="Врачи клиники, листайте влево и вправо">
+        <li class="doctor" aria-roledescription="слайд" aria-label="Врач 1 из 4">
+          <figure class="pic">
+            <img src="../assets/demo-photos/doctor-2.jpg" width="1600" height="900" loading="lazy"
+                 alt="Демо-портрет: врач в&nbsp;белом халате и&nbsp;очках, руки скрещены" style="object-position: 50% 25%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="doctor__body">
+            <p class="doctor__name"><span class="stub">[ФИО врача]</span></p>
+            <p class="doctor__role"><span class="stub">[специальность]</span></p>
+            <dl class="doctor__facts">
+              <div><dt>Стаж</dt><dd><span class="stub">[лет]</span></dd></div>
+              <div><dt>Образование</dt><dd><span class="stub">[вуз, год]</span></dd></div>
+              <div><dt>Сертификаты</dt><dd><span class="stub">[курсы]</span></dd></div>
+            </dl>
+            <a class="btn btn--primary" href="#zapis">Записаться к&nbsp;врачу</a>
+          </div>
+        </li>
+        <li class="doctor" aria-roledescription="слайд" aria-label="Врач 2 из 4">
+          <figure class="pic">
+            <img src="../assets/demo-photos/doctor-3.jpg" width="1600" height="1067" loading="lazy"
+                 alt="Демо-портрет: врач в&nbsp;белом халате со&nbsp;стетоскопом на&nbsp;светлом фоне" style="object-position: 52% 20%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="doctor__body">
+            <p class="doctor__name"><span class="stub">[ФИО врача]</span></p>
+            <p class="doctor__role"><span class="stub">[специальность]</span></p>
+            <dl class="doctor__facts">
+              <div><dt>Стаж</dt><dd><span class="stub">[лет]</span></dd></div>
+              <div><dt>Образование</dt><dd><span class="stub">[вуз, год]</span></dd></div>
+              <div><dt>Сертификаты</dt><dd><span class="stub">[курсы]</span></dd></div>
+            </dl>
+            <a class="btn btn--primary" href="#zapis">Записаться к&nbsp;врачу</a>
+          </div>
+        </li>
+        <li class="doctor" aria-roledescription="слайд" aria-label="Врач 3 из 4">
+          <figure class="pic">
+            <img src="../assets/demo-photos/doctor-6.jpg" width="1600" height="1090" loading="lazy"
+                 alt="Демо-фото: врач в&nbsp;маске и&nbsp;халате в&nbsp;стоматологическом кабинете" style="object-position: 42% 30%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="doctor__body">
+            <p class="doctor__name"><span class="stub">[ФИО врача]</span></p>
+            <p class="doctor__role"><span class="stub">[специальность]</span></p>
+            <dl class="doctor__facts">
+              <div><dt>Стаж</dt><dd><span class="stub">[лет]</span></dd></div>
+              <div><dt>Образование</dt><dd><span class="stub">[вуз, год]</span></dd></div>
+              <div><dt>Сертификаты</dt><dd><span class="stub">[курсы]</span></dd></div>
+            </dl>
+            <a class="btn btn--primary" href="#zapis">Записаться к&nbsp;врачу</a>
+          </div>
+        </li>
+        <li class="doctor" aria-roledescription="слайд" aria-label="Врач 4 из 4">
+          <figure class="pic">
+            <img src="../assets/demo-photos/doctor-4.jpg" width="1600" height="2400" loading="lazy"
+                 alt="Демо-фото: врач в&nbsp;маске, шапочке и&nbsp;лупах за&nbsp;работой" style="object-position: 50% 22%;">
+            <span class="demo-tag">демо-фото</span>
+          </figure>
+          <div class="doctor__body">
+            <p class="doctor__name"><span class="stub">[ФИО врача]</span></p>
+            <p class="doctor__role"><span class="stub">[специальность]</span></p>
+            <dl class="doctor__facts">
+              <div><dt>Стаж</dt><dd><span class="stub">[лет]</span></dd></div>
+              <div><dt>Образование</dt><dd><span class="stub">[вуз, год]</span></dd></div>
+              <div><dt>Сертификаты</dt><dd><span class="stub">[курсы]</span></dd></div>
+            </dl>
+            <a class="btn btn--primary" href="#zapis">Записаться к&nbsp;врачу</a>
+          </div>
+        </li>
+        </ul>
+        <div class="carousel__nav">
+          <button class="carousel__btn" type="button" data-dir="-1" aria-label="Предыдущий врач">
+            <span class="icon icon--arrow-left" aria-hidden="true"></span>
+          </button>
+          <div class="carousel__dots"></div>
+          <button class="carousel__btn" type="button" data-dir="1" aria-label="Следующий врач">
+            <span class="icon icon--arrow-right" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+      <p class="doctors__foot"><a href="#">Все врачи и&nbsp;их&nbsp;документы</a></p>
+    </div>
+  </section>
+
+  <!-- 5. Первый визит -->
+  <section class="section" id="vizit" aria-labelledby="vizit-title">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="h2" id="vizit-title">Как проходит первый визит</h2>
+      </div>
+      <div class="visit">
+        <figure class="pic">
+          <img src="../assets/demo-photos/doctor-5.jpg" width="1600" height="1200" loading="lazy"
+               alt="Врач показывает пациентке в&nbsp;кресле снимок челюсти на&nbsp;экране" style="object-position: 55% 50%;">
+          <span class="demo-tag">демо-фото</span>
+        </figure>
+        <ol class="steps">
+          <li class="step">
+            <div>
+              <h3>Звоните или оставляете заявку</h3>
+              <p>Администратор подбирает время. Осмотр и&nbsp;консультацию можно пройти в&nbsp;день обращения.</p>
+            </div>
+          </li>
+          <li class="step">
+            <div>
+              <h3>Осмотр и&nbsp;консультация</h3>
+              <p>Врач смотрит зубы и&nbsp;рассказывает, что видит. Если нужен снимок, его делают на&nbsp;КТ. <span class="stub">[уточнить: в&nbsp;тот&nbsp;же визит?]</span></p>
+            </div>
+          </li>
+          <li class="step">
+            <div>
+              <h3>План лечения и&nbsp;стоимость</h3>
+              <p><span class="stub">[уточнить: даёте&nbsp;ли план и&nbsp;смету на&nbsp;руки, сколько стоит консультация]</span></p>
+            </div>
+          </li>
+          <li class="step">
+            <div>
+              <h3>Лечение</h3>
+              <p>Начинаем, когда вы&nbsp;согласны с&nbsp;планом и&nbsp;подписан договор на&nbsp;платные услуги.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Форма записи -->
+  <section class="section--tight" id="zapis" aria-labelledby="zapis-title">
+    <div class="wrap">
+      <div class="booking__panel">
+        <div class="booking__aside">
+          <h2 class="h2" id="zapis-title">Записаться на&nbsp;осмотр</h2>
+          <p class="muted">Оставьте имя и&nbsp;телефон. Администратор перезвонит в&nbsp;рабочее время <span class="stub">[в&nbsp;течение … минут]</span> и&nbsp;подберёт удобное время.</p>
+          <p class="muted">Можно и&nbsp;позвонить: <a href="tel:+74242500050">+7&nbsp;(4242)&nbsp;50-00-50</a>, ежедневно с&nbsp;9:00 до&nbsp;19:00.</p>
+        </div>
+
+        <form class="form" method="dialog" novalidate data-demo>
+          <div class="field">
+            <label for="name">Как к&nbsp;вам обращаться</label>
+            <input id="name" name="name" type="text" autocomplete="given-name" required>
+          </div>
+          <div class="field">
+            <label for="phone">Телефон</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="+7 (___) ___-__-__" pattern="[\d\s()+\-]{10,}" required aria-describedby="phone-error">
+            <p class="field__error" id="phone-error">Проверьте номер: нужно 10 цифр после +7.</p>
+          </div>
+          <fieldset class="field">
+            <legend>Когда удобно прийти</legend>
+            <div class="chips">
+              <label class="chip"><input type="radio" name="time" value="morning"><span>Утром, 9–12</span></label>
+              <label class="chip"><input type="radio" name="time" value="day"><span>Днём, 12–16</span></label>
+              <label class="chip"><input type="radio" name="time" value="evening"><span>Вечером, 16–19</span></label>
+              <label class="chip"><input type="radio" name="time" value="any" checked><span>Не&nbsp;важно</span></label>
+            </div>
+          </fieldset>
+          <label class="consent">
+            <input type="checkbox" id="consent" name="consent" required>
+            <span>Согласен на&nbsp;<a href="#">обработку персональных данных</a> в&nbsp;соответствии с&nbsp;<a href="#">политикой клиники</a>.</span>
+          </label>
+          <button class="btn btn--primary form__submit" type="submit">Отправить заявку</button>
+          <p class="form__demo" role="status" aria-live="polite" hidden>Это макет сайта: заявка никуда не&nbsp;отправлена, введённые данные не&nbsp;сохраняются. На&nbsp;настоящем сайте она придёт администратору клиники.</p>
+          <p class="form__privacy">О&nbsp;диагнозах и&nbsp;жалобах здесь писать не&nbsp;нужно, расскажете врачу на&nbsp;приёме.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Контакты и карта -->
+  <section class="section section--tight" id="kontakty" aria-labelledby="kontakty-title">
+    <div class="wrap contacts">
+      <div>
+        <h2 class="h2 contacts__title" id="kontakty-title">Как нас найти</h2>
+        <dl>
+          <div><dt>Адрес</dt><dd>Южно-Сахалинск, проспект Победы,&nbsp;65А</dd></div>
+          <div><dt>Ориентир</dt><dd><span class="stub">[вход, этаж, парковка]</span></dd></div>
+          <div><dt>Телефон</dt><dd><a href="tel:+74242500050">+7&nbsp;(4242)&nbsp;50-00-50</a></dd></div>
+          <div><dt>Часы работы</dt><dd>Ежедневно, 9:00–19:00</dd></div>
+          <div><dt>Мессенджеры</dt><dd><span class="stub">[WhatsApp / Telegram — есть&nbsp;ли у&nbsp;клиники]</span></dd></div>
+        </dl>
+      </div>
+      <div class="photo map" role="img" aria-label="Место для карты">
+        <span>Карта: Яндекс.Карты с&nbsp;меткой на&nbsp;пр.&nbsp;Победы, 65А. До&nbsp;согласия на&nbsp;cookie&nbsp;— статичная картинка карты и&nbsp;ссылка «Открыть в&nbsp;Яндекс.Картах».</span>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer deep">
+  <div class="wrap">
+    <p class="footer__warning">Имеются противопоказания. Необходима консультация специалиста.</p>
+    <div class="footer__grid">
+      <div>
+        <h2>Клиника</h2>
+        <p><span class="stub">[полное наименование юрлица]</span></p>
+        <p>ОГРН <span class="stub">[…]</span>, ИНН <span class="stub">[…]</span></p>
+        <p>Юр. адрес: <span class="stub">[…]</span></p>
+        <p>Факт. адрес: Южно-Сахалинск, пр.&nbsp;Победы,&nbsp;65А</p>
+      </div>
+      <div>
+        <h2>Лицензия</h2>
+        <p>Лицензия на&nbsp;медицинскую деятельность № <span class="stub">[…]</span> от&nbsp;<span class="stub">[дата]</span>, выдана <span class="stub">[кем]</span></p>
+        <p><a href="#">Проверить в&nbsp;реестре Росздравнадзора</a></p>
+      </div>
+      <div>
+        <h2>Пациентам</h2>
+        <ul>
+          <li><a href="#">Политика обработки персональных данных</a></li>
+          <li><a href="#">Согласие на&nbsp;обработку данных</a></li>
+          <li><a href="#">Правила записи и&nbsp;платные услуги</a></li>
+          <li><a href="#">Полный прайс-лист</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Контролирующие органы</h2>
+        <ul>
+          <li>Министерство здравоохранения Сахалинской области <span class="stub">[адрес, телефон]</span></li>
+          <li>Росздравнадзор по&nbsp;Сахалинской области <span class="stub">[…]</span></li>
+          <li>Роспотребнадзор по&nbsp;Сахалинской области <span class="stub">[…]</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>Стоматологическая клиника «Радикс», Южно-Сахалинск</p>
+      <p>Прототип для обсуждения с&nbsp;клиникой. Не&nbsp;публичная версия сайта.</p>
+      <p>Все фотографии в&nbsp;макете&nbsp;— демо из&nbsp;фотобанка Unsplash, это не&nbsp;снимки клиники и&nbsp;не&nbsp;её&nbsp;врачи. Для сайта клинику снимут фотограф и&nbsp;видеограф команды.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="callbar" aria-label="Быстрая связь">
+  <a class="btn btn--primary" href="tel:+74242500050">
+    <span class="icon icon--phone" aria-hidden="true"></span>
+    Позвонить
+  </a>
+  <a class="btn btn--quiet" href="#zapis">Записаться</a>
+</div>
+
+<!-- Динамика. Без библиотек и внешних CDN. -->
+<script src="../js/motion.js" defer></script>
+</body>
+</html>
